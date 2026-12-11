@@ -64,6 +64,14 @@
       "source": "JuliusBrussee/caveman",
       "sourceType": "github"
     },
+    "change-type": {
+      "commit": "fe1a40cb6465dfaaf091c0b329c1138f30906987",
+      "computedHash": "d20b4617d8868c5df61a353ed374fee6304321dd423f7d6616521bc92846b8ae",
+      "installMode": "copy",
+      "skillPath": "skills/change-type/SKILL.md",
+      "source": "farhnkrnapratma/change-type",
+      "sourceType": "github"
+    },
     "find-docs": {
       "commit": "02e1bc114027159b90cdc106daf17b17babe87fc",
       "computedHash": "80e435f2020187d04db0458a72f1c3cc0d5a16ab2d252bd06719a746136b89c1",
