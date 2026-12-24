@@ -8,6 +8,11 @@ SPDX-License-Identifier: MIT OR Apache-2.0
 
 This page describes the two things the agent shows you: the Change Brief before it starts, and the scope alert when it must stop. It also lists the risk levels and the workflow the agent follows.
 
+## Prerequisites
+
+- change-type installed ([Install change-type](../01-getting-started/01-install.md)).
+- The Change Types and their risk levels ([Change Types](01-change-types.md)).
+
 ## Workflow
 
 For every coding request, the agent:

@@ -8,6 +8,11 @@ SPDX-License-Identifier: MIT OR Apache-2.0
 
 This page lists all twenty Change Types: what each one is for, its default risk, and what it forbids. It also helps you choose between similar types. The full contract of each type, with constraints, success criteria and expected output, is in [`references/types.md`](../../skills/change-type/references/types.md).
 
+## Prerequisites
+
+- change-type installed ([Install change-type](../01-getting-started/01-install.md)).
+- How a request names its type ([Ask for a change](../02-guides/01-ask-for-a-change.md)).
+
 ## Categories
 
 The types are grouped in the four maintenance categories of ISO/IEC 14764:
@@ -26,13 +31,13 @@ The types are grouped in the four maintenance categories of ISO/IEC 14764:
 | PATCH | LOW | Fix one known defect with the smallest possible change. | Refactoring unrelated code; new dependencies without a strong reason; file-wide formatting. | `PATCH: getUser(missingId) throws; return null instead.` |
 | BUG-FIX | LOW-MEDIUM | Fix a bug that may span several interacting components. | Refactoring code not tied to the bug; changing unrelated features. | `BUG-FIX: orders after midnight UTC get yesterday's date.` |
 | HOTFIX | MEDIUM | Resolve a critical production issue as fast as possible. | Architectural changes; changes that need a long review; migrations without a rollback. | `HOTFIX: checkout returns 500 for every card payment.` |
-| ROLLBACK | HIGH | Return the system to an earlier state after a bad change. | Combining the rollback with a fix; partial rollbacks. | `ROLLBACK: revert release 2.4.0 in production.` |
+| ROLLBACK | HIGH | Return the system to an earlier state after a bad change. | Combining the rollback with a fix; partial rollbacks. | `ROLLBACK: revert release 0.2.0 in production.` |
 | UPDATE | LOW-MEDIUM | Move dependencies or components to a newer compatible version. | New features that use the new version; business logic changes. | `UPDATE: bump all minor versions in package.json.` |
 | UPGRADE | HIGH | Move a platform or framework to a new major version. | Feature work in the same change; skipping versions that need migration steps. | `UPGRADE: Svelte 4 to Svelte 5.` |
 | MIGRATION | HIGH | Move to a different technology or architecture. | New features; business logic changes; one-way moves without a rollback path. | `MIGRATION: MySQL to PostgreSQL.` |
 | PORTING | HIGH | Make the software run on another platform, OS or runtime. | Features that exist on one platform only; business logic changes. | `PORTING: make the CLI run on Windows.` |
 | DEPLOYMENT | MEDIUM-HIGH | Deploy to an environment such as staging or production. | Application code changes; production without staging validation. | `DEPLOYMENT: ship the API to staging.` |
-| RELEASE | MEDIUM | Version, changelog, tag and package an official release. | Last-minute features; skipping tests. | `RELEASE: prepare 2.5.0.` |
+| RELEASE | MEDIUM | Version, changelog, tag and package an official release. | Last-minute features; skipping tests. | `RELEASE: prepare 0.2.0.` |
 | MAINTENANCE | LOW | Routine upkeep: dead code, docs, config, deprecation warnings. | Removing code still in use; logic changes; new features. | `MAINTENANCE: remove the unused v1 helpers.` |
 | HARDENING | MEDIUM | Close vulnerabilities and reduce the attack surface. | New features; functional regressions. | `HARDENING: validate upload file names.` |
 | INTEGRATION | MEDIUM-HIGH | Connect separate components or services. | Changing the core logic of either side; new features. | `INTEGRATION: send order events to the billing service.` |

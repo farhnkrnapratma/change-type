@@ -29,7 +29,7 @@ The most common failure.
 
 **Symptom:** the agent gets a PATCH and refactors the whole file.
 
-```
+```text
 User:  "Fix the null pointer in getUser()"
 Agent: Fixes the NPE, and also renames variables, extracts a helper,
        replaces the loop with a stream, and adds logging.
@@ -48,7 +48,7 @@ Agent: Fixes the NPE, and also renames variables, extracts a helper,
 **Symptom:** the user writes "fix this bug" and the agent decides the scope on
 its own.
 
-```
+```text
 User:  "fix this bug"
 Agent: (assumes FEATURE because the bug needs a redesign)
        Rewrites the module and adds a new abstraction.
@@ -80,7 +80,7 @@ information.
 **Symptom:** the agent does a REFACTOR, a BUG-FIX, and an OPTIMIZATION in one
 commit.
 
-```
+```text
 "While I was there, I refactored it to be easier to maintain, and I also
 optimized the slow query."
 ```

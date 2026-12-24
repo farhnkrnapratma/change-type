@@ -45,7 +45,7 @@ Use the category to decide when a Change Type feels ambiguous.
 
 ## PATCH
 
-```
+```text
 Change Type : PATCH
 Risk Level  : LOW
 Category    : Corrective
@@ -84,7 +84,7 @@ Goal        : Fix an identified defect with the smallest possible change.
 
 ## BUG-FIX
 
-```
+```text
 Change Type : BUG-FIX
 Risk Level  : LOW-MEDIUM
 Category    : Corrective
@@ -122,7 +122,7 @@ lines. A BUG-FIX may span several files when the bug is complex.
 
 ## HOTFIX
 
-```
+```text
 Change Type : HOTFIX
 Risk Level  : MEDIUM
 Category    : Corrective
@@ -162,7 +162,7 @@ Goal        : Resolve a critical production issue as fast as possible. Speed
 
 ## ROLLBACK
 
-```
+```text
 Change Type : ROLLBACK
 Risk Level  : HIGH
 Category    : Corrective
@@ -197,7 +197,7 @@ Goal        : Return the system to a previous state or version because a
 
 ## UPDATE
 
-```
+```text
 Change Type : UPDATE
 Risk Level  : LOW-MEDIUM
 Category    : Adaptive
@@ -233,7 +233,7 @@ Goal        : Move dependencies, libraries, configuration, or system
 
 ## UPGRADE
 
-```
+```text
 Change Type : UPGRADE
 Risk Level  : HIGH
 Category    : Adaptive
@@ -271,7 +271,7 @@ Goal        : Move a platform, framework, or infrastructure to a significantly
 
 ## MIGRATION
 
-```
+```text
 Change Type : MIGRATION
 Risk Level  : HIGH
 Category    : Adaptive
@@ -311,7 +311,7 @@ Goal        : Move the system from its current technology or architecture to a
 
 ## PORTING
 
-```
+```text
 Change Type : PORTING
 Risk Level  : HIGH
 Category    : Adaptive
@@ -345,7 +345,7 @@ Goal        : Make the software run on a different platform, OS, or runtime.
 
 ## DEPLOYMENT
 
-```
+```text
 Change Type : DEPLOYMENT
 Risk Level  : MEDIUM-HIGH
 Category    : Adaptive
@@ -383,7 +383,7 @@ Goal        : Deploy the application to an environment such as staging or
 
 ## RELEASE
 
-```
+```text
 Change Type : RELEASE
 Risk Level  : MEDIUM
 Category    : Adaptive
@@ -419,7 +419,7 @@ Goal        : Prepare and publish an official version: versioning, changelog,
 
 ## MAINTENANCE
 
-```
+```text
 Change Type : MAINTENANCE
 Risk Level  : LOW
 Category    : Preventive
@@ -454,7 +454,7 @@ Goal        : Routine upkeep: remove dead code, update documentation, tidy
 
 ## HARDENING
 
-```
+```text
 Change Type : HARDENING
 Risk Level  : MEDIUM
 Category    : Preventive
@@ -489,7 +489,7 @@ Goal        : Improve security by closing vulnerabilities, reducing the attack
 
 ## INTEGRATION
 
-```
+```text
 Change Type : INTEGRATION
 Risk Level  : MEDIUM-HIGH
 Category    : Preventive
@@ -524,7 +524,7 @@ Goal        : Connect components, systems, or services that were separate so
 
 ## REFACTOR
 
-```
+```text
 Change Type : REFACTOR
 Risk Level  : HIGH
 Category    : Preventive
@@ -562,7 +562,7 @@ Goal        : Improve code structure without changing observable behavior.
 
 ## ENHANCEMENT
 
-```
+```text
 Change Type : ENHANCEMENT
 Risk Level  : MEDIUM
 Category    : Perfective
@@ -599,7 +599,7 @@ Goal        : Improve an existing feature without changing its purpose. UX,
 
 ## OPTIMIZATION
 
-```
+```text
 Change Type : OPTIMIZATION
 Risk Level  : MEDIUM
 Category    : Perfective
@@ -634,7 +634,7 @@ Goal        : Improve performance, resource efficiency, or response time
 
 ## REWORK
 
-```
+```text
 Change Type : REWORK
 Risk Level  : MEDIUM-HIGH
 Category    : Perfective
@@ -670,7 +670,7 @@ Goal        : Redo work because the previous implementation did not meet the
 
 ## FEATURE
 
-```
+```text
 Change Type : FEATURE
 Risk Level  : MEDIUM-HIGH
 Category    : Perfective
@@ -708,7 +708,7 @@ Goal        : Implement new functionality that does not exist yet.
 
 ## MODERNIZATION
 
-```
+```text
 Change Type : MODERNIZATION
 Risk Level  : HIGH
 Category    : Perfective
@@ -743,7 +743,7 @@ Goal        : Move technology, architecture, or design patterns to a more
 
 ## REWRITE
 
-```
+```text
 Change Type : REWRITE
 Risk Level  : VERY HIGH
 Category    : Perfective

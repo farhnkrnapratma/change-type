@@ -8,6 +8,10 @@ SPDX-License-Identifier: MIT OR Apache-2.0
 
 This page explains the problem change-type solves, why a short brief is enough to solve it, and where the twenty types come from.
 
+## Prerequisites
+
+- None to read this page. It helps to have seen one Change Brief first ([Your first change](../01-getting-started/02-first-change.md)).
+
 ## The problem: changes that grow
 
 Ask a coding agent to fix one bug, and it may also rename a few variables, reformat the file, "improve" a function nearby and add a helper for later. Each step looks helpful. Together they make a diff that is hard to review, mixes risky and safe changes, and can break things you never asked it to touch.
