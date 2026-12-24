@@ -22,7 +22,9 @@ bunx skills add farhnkrnapratma/change-type --skill change-type -a claude-code -
 ## Documentation
 
 - [How it works](docs/01-how-it-works.md)
-- [Change types](docs/02-change-types.md)
+- [Change types](docs/02-change-types.md): all twenty, and how to choose
+- [Usage](docs/03-usage.md): install, ask, read the brief, answer a scope alert
+- [FAQ and troubleshooting](docs/04-faq.md)
 
 ## License
 
