@@ -16,7 +16,7 @@ bun install    # commitlint and the git hooks
 
 ## Layout
 
-```
+```text
 skills/change-type/SKILL.md     the skill: the brief and the rules for each Change Type
 skills/change-type/references/  the per-type references the skill loads on demand
 ```

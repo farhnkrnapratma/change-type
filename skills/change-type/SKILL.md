@@ -38,7 +38,7 @@ not, and how success is proven.
 
 Show this before executing:
 
-```
+```text
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 CHANGE TYPE : <TYPE>
 SCOPE       : <files, modules, or components that may change>
@@ -87,7 +87,7 @@ When in doubt, raise the risk level rather than lower it.
 
 Use this format:
 
-```
+```text
 ⚠️  SCOPE ALERT
 To finish [task], I need to touch [area outside scope].
 Options:
