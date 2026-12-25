@@ -64,5 +64,6 @@ The [documentation index](docs/README.md) lists every page:
 ## Contributing, security and license
 
 - Contributing: see [CONTRIBUTING.md](CONTRIBUTING.md).
+- Code of conduct: everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
 - Security: report problems privately as described in [SECURITY.md](SECURITY.md).
 - License: dual-licensed under [MIT](LICENSE-MIT) or [Apache 2.0](LICENSE-APACHE), at your option.

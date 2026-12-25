@@ -6,6 +6,8 @@ SPDX-License-Identifier: MIT OR Apache-2.0
 
 # Contributing to change-type
 
+Everyone taking part in this project follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+
 ## Setup
 
 You need [Bun](https://bun.sh) and, optionally, [Nix](https://nixos.org) for the formatter.
